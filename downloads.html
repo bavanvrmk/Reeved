@@ -61,30 +61,55 @@
           ><span>5.5.0 · Standalone app with manual routing</span><b>EXE ↓</b></a
         >
         <a
-          href="https://github.com/bavanvrmk/Reeved/releases/download/v5.4.4/Reeved-Android.apk"
+          href="https://github.com/bavanvrmk/Reeved/releases/download/v5.5.0/Reeved-Sync.apk"
           ><strong>Android</strong
-          ><span>5.4.4 · Android 9+ · Signed APK</span><b>APK ↓</b></a
+          ><span>5.5.0 · Android 8+ · New app, installs alongside Reeved</span><b>APK ↓</b></a
         >
       </div>
-      <p>Windows files are unsigned. Check the
-        <a href="https://github.com/bavanvrmk/Reeved/releases/download/v5.5.0/SHA256SUMS.txt">SHA-256 checksums</a>
-        before installing. Android 5.4.4 remains the latest signed Android release.</p>
+      <aside class="install-note">
+        <strong>Already have Reeved on Android?</strong>
+        <p>Keep the old app installed. Version 5.5 uses a new signing key and
+          appears as <strong>Reeved Sync</strong>. Download it here once.
+          The old app’s update button cannot make this switch.</p>
+        <p>Presets, settings and playlists stay in the old app. Note your
+          speaker positions and save your video links before switching.
+          Leave the old reeve and recreate your setup in Reeved Sync.
+          Removing the old app erases its local data.</p>
+      </aside>
+      <section class="setup" id="android">
+        <h2>Install on Android.</h2>
+        <ol>
+          <li><strong>Download the signed APK.</strong>
+            <p>On Android 8 or later, tap Android above. Open
+              <strong>Reeved-Sync.apk</strong> from your browser’s downloads or Files.</p></li>
+          <li><strong>Approve this installation.</strong>
+            <p>If Android asks, tap Settings and turn on <strong>Allow from this source</strong>
+              for the browser or file manager you used. Go back and tap Install.
+              Keep Play Protect on. You can turn that source permission off again after installation.</p></li>
+          <li><strong>Open Reeved Sync.</strong>
+            <p>Check About for version 5.5.0. For future releases use
+              <strong>About → Check for updates</strong> inside Reeved Sync.
+              Android may ask you to allow installs from Reeved Sync then.</p></li>
+        </ol>
+      </section>
+      <p>Verify the <a href="https://github.com/bavanvrmk/Reeved/releases/download/v5.5.0/Reeved-Sync.apk.sha256">Android SHA-256 checksum</a>
+        or the <a href="https://github.com/bavanvrmk/Reeved/releases/download/v5.5.0/SHA256SUMS.txt">Windows checksums</a>.
+        The Windows files are unsigned.</p>
       <section class="setup">
         <h2>First setup.</h2>
         <ol>
           <li>
-            <strong>Install on each device.</strong>
+            <strong>Using Windows?</strong>
             <p>
               Use the MSI on your Windows 10 or 11 x64 host for the surround
               output. Windows requires WebView2 and .NET Framework 4.7.2 or
-              later. On Android 9 or later, open the APK and confirm installation
-              when prompted. For a new Android 8 installation, download the <a href="https://github.com/bavanvrmk/Reeved/releases/download/v5.4.4/Reeved-Android-Fresh.apk">Android 8 APK</a>. Android 8 cannot migrate the old signing key. Uninstalling erases presets.
+              later. For portable use with manual audio routing, open the EXE instead.
             </p>
           </li>
           <li>
             <strong>Join the same reeve.</strong>
             <p>
-              Connect to the same local network. On Windows 5.5, choose
+              Connect to the same local network. On either platform, choose
               <strong>Create a reeve</strong> or <strong>Find reeves</strong>
               in the welcome guide. You can skip it and replay it in Settings.
               Create a reeve on one device,
@@ -101,7 +126,7 @@
             </p>
             <p>
               For YouTube, open the YouTube tab on each viewer and add a video
-              to the shared queue. On Windows 5.5 you can add just the video
+              to the shared queue. You can add just the video
               from a playlist link or include the whole public playlist.
             </p>
           </li>

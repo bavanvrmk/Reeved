@@ -945,6 +945,16 @@ details[open] summary:after {
 .download-page h1 {
   font-size: clamp(68px, 14vw, 160px);
 }
+.install-note {
+  border-left: 4px solid #9f4728;
+  background: #efe6d8;
+  padding: clamp(16px, 3vw, 32px);
+  line-height: 1.5;
+}
+.install-note p {
+  margin: 8px 0 0;
+  max-width: 78ch;
+}
 .setup {
   padding-block: 40px;
   display: grid;

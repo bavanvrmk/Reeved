@@ -1,6 +1,6 @@
-# PulseSync 5.2 - Session header and live dot display (v5.2.0)
+# PulseSync 5.2.1 - Control refinements (v5.2.1)
 
-[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.2.0)
+[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.2.1)
 
 This archive contains distribution records only. For the app, download an installer from the release page.
 
@@ -8,6 +8,6 @@ This archive contains distribution records only. For the app, download an instal
 
 File | Bytes | SHA-256
 --- | ---: | ---
-PulseSync-Android.apk | 62406 | 42248ddf41c4314444b0016604eb0306ada6364b8415db8bf281e7a65147a38c
-PulseSync.exe | 1167360 | 4fca5b155ba57864712da0cc33d0e2d9f8f6fd76b04a4bcd01bcba06df1044f8
-SHA256SUMS.txt | 170 | ec1107e706d9ce9c088d4c9e660b51f71ed3bfe07176050e51aaf8c7601d700f
+PulseSync-Android.apk | 66502 | 1b8f8675f26b29955460aec0d481d3f584fbae6f9bd96cffb211653a183aa2b4
+PulseSync.exe | 1171456 | 73522886256a22555e0e68336af0952761e8fd4ea70d134201504ed192fc15be
+SHA256SUMS.txt | 170 | 53710772547d484b11bdf707bb74aa38b5a7fe3c61cd05813cf446e0ad375040

@@ -1,6 +1,6 @@
-# PulseSync 5.2.1 - Control refinements (v5.2.1)
+# Reeved 5.4.2 (v5.4.2)
 
-[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.2.1)
+[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.4.2)
 
 This archive contains distribution records only. For the app, download an installer from the release page.
 
@@ -8,6 +8,6 @@ This archive contains distribution records only. For the app, download an instal
 
 File | Bytes | SHA-256
 --- | ---: | ---
-PulseSync-Android.apk | 66502 | 1b8f8675f26b29955460aec0d481d3f584fbae6f9bd96cffb211653a183aa2b4
-PulseSync.exe | 1171456 | 73522886256a22555e0e68336af0952761e8fd4ea70d134201504ed192fc15be
-SHA256SUMS.txt | 170 | 53710772547d484b11bdf707bb74aa38b5a7fe3c61cd05813cf446e0ad375040
+Reeved-Android.apk | 161450 | a71f6a330cff05ae4128064a2306728dee658ff21ed3cc8f83921523f8407ab9
+Reeved-Setup.msi | 2478080 | 7b908feaf6eacc84f18d31b90896eea0d0008e21419a75e5afbd5c4efcdb4c3f
+Reeved.exe | 2086400 | 1d155985b48d57243939b30183d213d5aec282c52111190c3da43df54641c3b2

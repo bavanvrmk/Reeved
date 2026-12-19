@@ -1,6 +1,6 @@
-# PulseSync 4.1.0 - Playback controls (v4.1.0)
+# PulseSync 5.1 - Bottom navigation and output visualization (v5.1.0)
 
-[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v4.1.0)
+[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.1.0)
 
 This archive contains distribution records only. For the app, download an installer from the release page.
 
@@ -8,6 +8,6 @@ This archive contains distribution records only. For the app, download an instal
 
 File | Bytes | SHA-256
 --- | ---: | ---
-PulseSync-Android.apk | 58248 | 74854087a446806a431b453433716e61ba433990b79959caae6cabffdad551c0
-PulseSync.exe | 1152512 | 9a5339cb28079c67169b98fea0e1a69a41eaea813ff161c3569c6124627e3b38
-SHA256SUMS.txt | 170 | aa5516c1522c5409e5ab5169270a5ebca37a58e1f8a7d07cb71fa2616efec66e
+PulseSync-Android.apk | 62406 | c3e90e910bdc40c3b8d53ff181f2846682f19f79b75477fbabe400bb2f3f78dd
+PulseSync.exe | 1167360 | b3879ccf6ddc05667bb97685c500cbe58885c293211e751eff7053081b79f9ba
+SHA256SUMS.txt | 170 | dc912de246de1689f98ee150ceed7d2da670451708754005e2d6a860c99409f3

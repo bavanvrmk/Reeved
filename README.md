@@ -1,6 +1,6 @@
-# Reeved 5.6.0 for Windows and Android (v5.6.0)
+# Reeved 5.6.1 for Windows and Android (v5.6.1)
 
-[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.6.0)
+[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v5.6.1)
 
 This archive contains distribution records only. For the app, download an installer from the release page.
 
@@ -8,8 +8,8 @@ This archive contains distribution records only. For the app, download an instal
 
 File | Bytes | SHA-256
 --- | ---: | ---
-Reeved-Setup.msi | 2830336 | ad4a653ad1d674857e0fa3d6273bd7ea157957a5cdecb6785ada7374a6f557ed
-Reeved-Sync.apk | 182063 | 57e604b42da806156fb1f5601a3b240bfa0c1459ede7da4487cdeb134b924ece
-Reeved-Sync.apk.sha256 | 83 | 049d7e84499b6bbbdb58fb8c28b7daf06e4bb0468d33770710f6d6d81c0ab49a
-Reeved.exe | 2126336 | 29b2bbdb6194734096c6d35bba107efafc47ad64b15bba67bd9d43215a95134b
-SHA256SUMS.txt | 245 | 36598aad7fd344687ce433205841d7161394bc8df20f7fecf76a4baa927d6f91
+Reeved-Setup.msi | 2830336 | 2f3f067b7c60c7d691d257cdcc1fd97f48edb51c44e134c4c3f89c1d36f65993
+Reeved-Sync.apk | 186159 | 913e97516500093e4e41f163715894b1e9c8537f2ec2d589fbe2650c1389e4da
+Reeved-Sync.apk.sha256 | 82 | b6eba154c2976787d0b8fb4fafa16a21e1613c742b5b934c08448178f003d1fc
+Reeved.exe | 2136064 | a53581d1bb57d4862396b77a2c503612153c899470aa11bc4121c9467655fcd2
+SHA256SUMS.txt | 242 | 8842b91c001ae6a51c955e5555acb018b4ce0e685ecd8eb11d866a403bfae2b0

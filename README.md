@@ -1,6 +1,6 @@
-# PulseSync 2.0.0 (v2.0.0)
+# PulseSync 3.0.0 · VLC surround speakers (v3.0.0)
 
-[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v2.0.0)
+[Official release files](https://github.com/bavanvrmk/Reeved/releases/tag/v3.0.0)
 
 This archive contains distribution records only. For the app, download an installer from the release page.
 
@@ -8,6 +8,6 @@ This archive contains distribution records only. For the app, download an instal
 
 File | Bytes | SHA-256
 --- | ---: | ---
-PulseSync-Android.apk | 41735 | 99ced5445dbe7ae9c5294a9b4d08e3da5a8c951e429efbcd692c1cf164e946e5
-PulseSync.exe | 1086976 | 11ea99db15345566fc717bbdafa738364eb71c4173b15984d25dfae7f3e2292d
-SHA256SUMS.txt | 170 | f79c041ab98459439894f151a7108d22cae382d5d405d86496f2d0644c14bc6d
+PulseSync-Android.apk | 49991 | d4793815bffa1f4045cff18423417839a1ede8284ed92d7e353866172508d01b
+PulseSync.exe | 1121792 | 4ffb445b3b038747059f15375b5accb32aa6bf6b6212ce606ba24d3010c952d2
+SHA256SUMS.txt | 170 | 1d09b19ef633259bff1985f3f36591a65e32019d1e8f83092784f599b71db59d

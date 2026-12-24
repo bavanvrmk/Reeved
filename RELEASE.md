@@ -1,6 +1,6 @@
 ## Windows setup
 
-- The Start menu shortcut now uses Reeved’s icon in Windows Search. Install the MSI to update the shortcut. The portable EXE does not create a Start menu entry.
+- The Start menu shortcut now points directly to Reeved.exe so Windows Search can read its embedded icon. Install the MSI to update the shortcut. The portable EXE does not create a Start menu entry.
 - When you click **Install Reeved**, setup asks Windows to bring the administrator approval prompt forward. If Windows keeps it in the background, select the flashing shield on the taskbar.
 
 Close Reeved before installing. Choose **Reeved-Setup.msi** for the installed app with Reeved Surround or **Reeved.exe** for portable use. Windows 10 or 11 x64, WebView2 and .NET Framework 4.7.2 or later are required. Both Windows files are unsigned. Verify the [SHA-256 checksums](https://github.com/bavanvrmk/Reeved/releases/download/v5.6.2/SHA256SUMS.txt) before opening them.

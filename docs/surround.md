@@ -1,8 +1,8 @@
-# Windows surround output on dev
+# Windows surround output
 
-Install **Reeved-Setup.msi** on the Windows host. Setup includes the signed VB-Audio driver, names the primary playback output **Reeved Surround**, and installs a listener for the Windows speaker picker. If Windows needs a restart to publish the device, the listener completes setup at sign-in.
+Install **Reeved-Setup.msi** on the Windows host. Setup includes the signed VB-Audio driver and names the primary playback output **Reeved Surround**. If Windows needs a restart, open Reeved afterwards to finish setup. Reeved does not start at sign-in.
 
-Select **Reeved Surround** in the Windows speaker picker. Reeved opens if needed, uses your hosted reeve, or creates one with the access setting from Settings. Join that reeve on each receiver and connect its assigned speaker position. Switching the Windows default back to your speakers stops the automatic route and keeps the reeve open. Leaving or stopping manually holds until the next selection. A PC already acting as a guest keeps its receiver role. App-specific output overrides in Volume Mixer do not change the system picker selection.
+Open Reeved and select **Reeved Surround** in the Windows speaker picker. Reeved uses your hosted reeve or creates one with the access setting from Settings. Join that reeve on each receiver and connect its assigned speaker position. Switching the Windows default back to your speakers stops the automatic route and keeps the reeve open. Leaving or stopping manually holds until the next selection. A PC already acting as a guest keeps its receiver role. App-specific output overrides in Volume Mixer do not change the system picker selection.
 
 Setup reuses the primary VB-CABLE playback endpoint when already installed. Uninstall restores its original label, or removes the driver if Reeved installed it. VB-CABLE is donationware from VB-Audio. [Support VB-Audio and review licensing](https://vb-audio.com/Services/licensing.htm)
 

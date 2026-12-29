@@ -945,6 +945,33 @@ details[open] summary:after {
 .download-page h1 {
   font-size: clamp(68px, 14vw, 160px);
 }
+.download-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.github-star {
+  gap: 9px;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+.github-star svg {
+  fill: var(--hot);
+  stroke: var(--ink);
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+.github-star:hover,
+.github-star:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
 .install-note {
   border-left: 4px solid #9f4728;
   background: #efe6d8;
